@@ -30,7 +30,7 @@ foreach (benchmarkScenarioMatrix([
 	$tests[] = $test;
 	}
 
-foreach (['Atlas', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFUI', 'PHPFUIBatch', 'Propel2', 'RedBean', 'DivergenceV3', 'Yii'] as $namespace)
+foreach (['Atlas', 'Bootgly', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFUI', 'PHPFUIBatch', 'Propel2', 'RedBean', 'DivergenceV3', 'Yii'] as $namespace)
 	{
 	foreach (benchmarkScenarioMatrix([
 		'namespace' => $namespace,
@@ -53,7 +53,7 @@ foreach (['Atlas', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFU
 		}
 	}
 
-foreach (['Atlas', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFUI', 'PHPFUIBatch', 'Propel2', 'RedBean', 'DivergenceV2', 'DivergenceV3', 'Yii'] as $namespace)
+foreach (['Atlas', 'Bootgly', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFUI', 'PHPFUIBatch', 'Propel2', 'RedBean', 'DivergenceV2', 'DivergenceV3', 'Yii'] as $namespace)
 	{
 	foreach (benchmarkScenarioMatrix([
 		'namespace' => $namespace,
@@ -65,7 +65,7 @@ foreach (['Atlas', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFU
 		}
 	}
 
-foreach (['ActiveRecord', 'Atlas', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFUI', 'PHPFUIBatch', 'Propel2', 'RedBean', 'DivergenceV3', 'Yii'] as $namespace)
+foreach (['ActiveRecord', 'Atlas', 'Bootgly', 'Cake', 'CakeCached', 'Cycle', 'Doctrine', 'Eloquent', 'PHPFUI', 'PHPFUIBatch', 'Propel2', 'RedBean', 'DivergenceV3', 'Yii'] as $namespace)
 	{
 	foreach (benchmarkScenarioMatrix([
 		'namespace' => $namespace,

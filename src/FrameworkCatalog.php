@@ -19,6 +19,10 @@ final class FrameworkCatalog
 			'display_name' => 'ActiveRecord',
 			'package_name' => 'php-patterns/activerecord',
 		],
+		'Bootgly' => [
+			'display_name' => 'Bootgly',
+			'package_name' => 'bootgly/bootgly',
+		],
 		'Cake' => [
 			'display_name' => 'Cake',
 			'package_name' => 'cakephp/cakephp',
