@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "bootgly/bootgly",
-            "version": "v1.4.0",
+            "version": "v1.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bootgly/bootgly.git",
-                "reference": "f4bc8f4c039505c2ce6040292f71108ed76b2b48"
+                "reference": "1d364ecd895def7c716feb867a65ed19538361fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bootgly/bootgly/zipball/f4bc8f4c039505c2ce6040292f71108ed76b2b48",
-                "reference": "f4bc8f4c039505c2ce6040292f71108ed76b2b48",
+                "url": "https://api.github.com/repos/bootgly/bootgly/zipball/1d364ecd895def7c716feb867a65ed19538361fd",
+                "reference": "1d364ecd895def7c716feb867a65ed19538361fd",
                 "shasum": ""
             },
             "require": {
@@ -61,7 +61,7 @@
             ],
             "support": {
                 "issues": "https://github.com/bootgly/bootgly/issues",
-                "source": "https://github.com/bootgly/bootgly/tree/v1.4.0"
+                "source": "https://github.com/bootgly/bootgly/tree/v1.4.3"
             },
             "funding": [
                 {
@@ -69,8 +69,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-01T21:33:07+00:00",
-            "published-time": "2026-12-01T21:33:17+00:00"
+            "time": "2026-12-02T16:05:27+00:00",
+            "published-time": "2026-12-02T16:05:37+00:00"
         }
     ],
     "packages-dev": [],
