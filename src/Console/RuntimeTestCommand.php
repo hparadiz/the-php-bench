@@ -29,6 +29,7 @@ final class RuntimeTestCommand extends Command
 		$frameworks = [
 			'ActiveRecord',
 			'Atlas',
+			'Bootgly',
 			'Cake',
 			'CakeCached',
 			'Cycle',

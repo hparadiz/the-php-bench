@@ -5,6 +5,7 @@ The PHP Bench is a benchmark harness for comparing PHP ORM behavior across multi
 Current ORM coverage:
 
 - ActiveRecord
+- Bootgly
 - Cake
 - CakeCached
 - Doctrine

@@ -1,0 +1,11 @@
+{
+    "name": "divergence/the-php-bench-runtime-bootgly",
+    "type": "project",
+    "require": {
+        "php": ">=8.4",
+        "bootgly/bootgly": "^1.4"
+    },
+    "scripts": {
+        "compile-phar": "php -d phar.readonly=0 ../../bin/the-php-bench runtime:build Bootgly"
+    }
+}

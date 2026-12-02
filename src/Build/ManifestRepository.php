@@ -93,6 +93,7 @@ final class ManifestRepository
 		return [
 			'ActiveRecord',
 			'Atlas',
+			'Bootgly',
 			'Cake',
 			'CakeCached',
 			'Cycle',

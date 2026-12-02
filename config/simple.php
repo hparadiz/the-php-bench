@@ -29,6 +29,12 @@ return [
 		$withSecrets($simple(['namespace' => 'Atlas', 'driver' => 'mysql', 'description' => 'Simple MySQL']), $benchmarkMySql),
 		$withSecrets($simple(['namespace' => 'Atlas', 'driver' => 'pgsql', 'description' => 'Simple PostgreSQL']), $benchmarkPostgres),
 
+		$simple(['namespace' => 'Bootgly', 'driver' => 'sqlite', 'description' => 'Simple sqlite::memory:', 'dbname' => ':memory:']),
+		$simple(['namespace' => 'Bootgly', 'driver' => 'sqlite', 'description' => 'Simple sqlite::file:', 'dbname' => 'simple-bootgly.sqlite']),
+		$withSecrets($simple(['namespace' => 'Bootgly', 'driver' => 'mysql', 'description' => 'Simple MySQL']), $benchmarkMySql),
+		$withSecrets($simple(['namespace' => 'Bootgly', 'driver' => 'mysql', 'description' => 'Simple MariaDB', 'port' => 3307]), $benchmarkMariaDb),
+		$withSecrets($simple(['namespace' => 'Bootgly', 'driver' => 'pgsql', 'description' => 'Simple PostgreSQL']), $benchmarkPostgres),
+
 		$simple(['namespace' => 'Cake', 'driver' => 'sqlite', 'description' => 'Simple sqlite::memory:', 'dbname' => ':memory:']),
 		$simple(['namespace' => 'Cake', 'driver' => 'sqlite', 'description' => 'Simple sqlite::file:', 'dbname' => 'simple-cake.sqlite']),
 		$withSecrets($simple(['namespace' => 'Cake', 'driver' => 'mysql', 'description' => 'Simple MySQL']), $benchmarkMySql),
